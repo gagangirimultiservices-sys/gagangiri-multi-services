@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0a2540;
+  --color-navy-800: #0d3052;
+  --color-gold: #c9a227;
+  --color-gold-light: #e0bc4a;
+  --color-cream: #f8f6f1;
+  --font-sans: "Noto Sans Devanagari", "Segoe UI", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream font-sans text-navy antialiased;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-gold;
+  }
+}
